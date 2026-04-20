@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stopwatch</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <section class="stopwatch-card" aria-labelledby="stopwatch-title">
+      <p class="eyebrow">Vanilla JavaScript Stopwatch</p>
+      <h1 id="stopwatch-title">Track every second cleanly</h1>
+
+      <div class="time-display" role="timer" aria-live="polite" aria-atomic="true">
+        <span id="minutes">00</span>
+        <span class="time-separator">:</span>
+        <span id="seconds">00</span>
+        <span class="time-separator">.</span>
+        <span id="milliseconds">000</span>
+      </div>
+
+      <div class="controls" aria-label="Stopwatch controls">
+        <button id="startPauseBtn" class="control-button primary" type="button">Start</button>
+        <button id="lapBtn" class="control-button" type="button" disabled>Lap</button>
+        <button id="resetBtn" class="control-button" type="button">Reset</button>
+      </div>
+
+      <section class="laps-panel" aria-labelledby="laps-title">
+        <div class="laps-header">
+          <h2 id="laps-title">Lap Times</h2>
+          <span id="lapCount" class="lap-count">0 laps</span>
+        </div>
+        <ol id="lapsList" class="laps-list" aria-live="polite"></ol>
+        <p id="emptyState" class="empty-state">No laps recorded yet.</p>
+      </section>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
